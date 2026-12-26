@@ -368,7 +368,7 @@
       "name": "6.6 Payload missing model_id rejected",
       "passed": true,
       "score": 1.0,
-      "detail": "API payload is missing required fields: project_id, model_id."
+      "detail": "API payload is missing required fields: model_id, project_id."
     },
     {
       "name": "7.1 Token budget within limit accepted",
